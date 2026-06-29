@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "BatteryDashboard/1.0.0": {
+        "runtime": {
+          "BatteryDashboard.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BatteryDashboard/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

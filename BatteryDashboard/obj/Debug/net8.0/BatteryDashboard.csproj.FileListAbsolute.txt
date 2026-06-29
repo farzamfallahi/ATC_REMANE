@@ -1,0 +1,14 @@
+/home/farzam/Desktop/ATC_REMANE/BatteryDashboard/bin/Debug/net8.0/BatteryDashboard
+/home/farzam/Desktop/ATC_REMANE/BatteryDashboard/bin/Debug/net8.0/BatteryDashboard.deps.json
+/home/farzam/Desktop/ATC_REMANE/BatteryDashboard/bin/Debug/net8.0/BatteryDashboard.runtimeconfig.json
+/home/farzam/Desktop/ATC_REMANE/BatteryDashboard/bin/Debug/net8.0/BatteryDashboard.dll
+/home/farzam/Desktop/ATC_REMANE/BatteryDashboard/bin/Debug/net8.0/BatteryDashboard.pdb
+/home/farzam/Desktop/ATC_REMANE/BatteryDashboard/obj/Debug/net8.0/BatteryDashboard.GeneratedMSBuildEditorConfig.editorconfig
+/home/farzam/Desktop/ATC_REMANE/BatteryDashboard/obj/Debug/net8.0/BatteryDashboard.AssemblyInfoInputs.cache
+/home/farzam/Desktop/ATC_REMANE/BatteryDashboard/obj/Debug/net8.0/BatteryDashboard.AssemblyInfo.cs
+/home/farzam/Desktop/ATC_REMANE/BatteryDashboard/obj/Debug/net8.0/BatteryDashboard.csproj.CoreCompileInputs.cache
+/home/farzam/Desktop/ATC_REMANE/BatteryDashboard/obj/Debug/net8.0/BatteryDashboard.dll
+/home/farzam/Desktop/ATC_REMANE/BatteryDashboard/obj/Debug/net8.0/refint/BatteryDashboard.dll
+/home/farzam/Desktop/ATC_REMANE/BatteryDashboard/obj/Debug/net8.0/BatteryDashboard.pdb
+/home/farzam/Desktop/ATC_REMANE/BatteryDashboard/obj/Debug/net8.0/BatteryDashboard.genruntimeconfig.cache
+/home/farzam/Desktop/ATC_REMANE/BatteryDashboard/obj/Debug/net8.0/ref/BatteryDashboard.dll
